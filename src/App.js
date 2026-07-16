@@ -27,6 +27,8 @@ import Reports from "./pages/admin/Reports";
 import Communications from "./pages/admin/Communications";
 import Profile from "./pages/admin/Profile";
 import Settings from "./pages/admin/Settings";
+import UserFeedback from "./pages/user/UserFeedback";
+import AdminFeedback from "./pages/admin/AdminFeedback";
 
 function App() {
   return (
@@ -56,7 +58,7 @@ function App() {
 <Route path="/login" element={<Login />} />
         <Route path="/adminlogin" element={<AdminLogin />} />
 
-       <Route
+        <Route
   path="/dashboard"
   element={
     <ProtectedRoute allowedRole="admin">
@@ -72,6 +74,8 @@ function App() {
         <Route path="/communications" element={<Communications />} />
         <Route path="/profile" element={<Profile />} />
         <Route path="/settings" element={<Settings />} />
+        <Route path="/admin-feedback" element={<AdminFeedback />} />
+        <Route path="/user-feedback" element={<UserFeedback />} />
 
         <Route
   path="/user-dashboard"
